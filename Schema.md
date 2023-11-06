@@ -1,6 +1,6 @@
 ### Database Schema (Postgres SQL)
 
-## [Users](https://github.com/junjason/FacebookClone/wiki/Schema#Users)
+## [Users](https://github.com/junjason/Facebook_Clone/wiki/Schema#Users)
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | bigint    | not null, primary key     |
@@ -23,7 +23,7 @@
 * has_many :likers
 
 
-## [Friend Connection](<https://github.com/junjason/FacebookClone/wiki/Schema#Friend Connection>)
+## [Friend Connection](<https://github.com/junjason/Facebook_Clone/wiki/Schema#Friend Connection>)
 | column name | data type            | details                        |
 |-------------|----------------------|--------------------------------|
 | id          | bigint               | not null, primary key          |
@@ -36,7 +36,7 @@
 * belongs_to :friend
 
 
-## [Posts](https://github.com/junjason/FacebookClone/wiki/Schema#Posts)
+## [Posts](https://github.com/junjason/Facebook_Clone/wiki/Schema#Posts)
 | column name  | data type            | details                        |
 |--------------|----------------------|--------------------------------|
 | id           | bigint               | not null, primary key          |
@@ -52,7 +52,7 @@
 * has_many :likes, as: :likeable 
 * has_many :comments
 
-## [Comments](https://github.com/junjason/FacebookClone/wiki/Schema#Comments)
+## [Comments](https://github.com/junjason/Facebook_Clone/wiki/Schema#Comments)
 | column name       | data type            | details                        |
 |-------------------|----------------------|--------------------------------|
 | id                | bigint               | not null, primary key          |
@@ -71,7 +71,7 @@
 * has_many :likes, as: :likeable 
 
 
-## [Likes](<https://github.com/junjason/FacebookClone/wiki/Schema#Likes>)
+## [Likes](<https://github.com/junjason/Facebook_Clone/wiki/Schema#Likes>)
 | column name      | data type           | details                        |
 |------------------|---------------------|--------------------------------|
 | id               | bigint              | not null, primary key          |
