@@ -23,7 +23,7 @@
 * has_many :likers
 
 
-## [Friend Connection](<https://github.com/junjason/Facebook_Clone/wiki/Schema#Friend Connection>)
+## [Friend Connection](<https://github.com/junjason/Facebook_Clone/wiki/Schema#Friend-Connection>)
 | column name | data type            | details                        |
 |-------------|----------------------|--------------------------------|
 | id          | bigint               | not null, primary key          |
