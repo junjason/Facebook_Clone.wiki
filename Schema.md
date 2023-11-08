@@ -32,6 +32,7 @@
 | friend_id   | references (bigint)  | not null, indexed, foreign key |
 | created_at  | datetime             | not null                       |
 | updated_at  | datetime             | not null                       |
+* important: add_index on [user_id, friend_id], unique: true
 * user_id and friend_id is a foreign key to users table
 * belongs_to :user 
 * belongs_to :friend
