@@ -1,8 +1,8 @@
-### HTML
+# HTML
 
 * `GET /` - `StaticPagesController#FrontendIndex`
 
-### API Endpoints
+# API Endpoints
 
 ### [Users](https://github.com/junjason/Facebook_Clone/wiki/Backend-Routes#Users)
 * `GET /api/users` - gets user information
