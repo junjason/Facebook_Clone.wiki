@@ -46,7 +46,6 @@
 * Uses wildcard plus event.target.value of search bar to query for "simple search"
 
 ### 12. Add "# of Mutual Friends"
-* Uses adjacency list of friends to find mutual friends
 
 ### 13. Notifications
 
