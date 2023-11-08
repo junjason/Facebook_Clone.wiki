@@ -1,6 +1,5 @@
 ### Database Schema (Postgres SQL)
 
-* ADD phone_number to schema. Do migration!
 ## [Users](https://github.com/junjason/Facebook_Clone/wiki/Schema#Users)
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
