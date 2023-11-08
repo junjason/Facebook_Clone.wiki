@@ -5,14 +5,20 @@
   + `SignUpModal`
 
 + `/home`
+  + `NewStatusComponent`
   + `NewsFeed`
     + `PostsIndexComponent`
 
 + `/users/:userId`
-  + `ProfilePage`
+  + `ProfilePage` (when currentUser.id == userId)
+    + `NewStatusComponent`
     + `PostsIndexComponent`
-  + `UserWall`
+  + `UserWall`  (when currentUser.id != userId)
+    + `NewPostComponent`
     + `PostsIndexComponent`
+
+
+
 
 
  
