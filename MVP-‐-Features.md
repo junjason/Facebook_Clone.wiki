@@ -38,6 +38,7 @@
 
 ### 9. Pictures/albums
 * AWS S3
+* Create new table for pictures
 
 ### 10. Messaging
 * Websockets
