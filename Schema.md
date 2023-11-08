@@ -1,4 +1,4 @@
-### Database Schema (Postgres SQL)
+# Database Schema (Postgres SQL)
 
 ## [Users](https://github.com/junjason/Facebook_Clone/wiki/Schema#Users)
 | column name     | data type | details                   |
