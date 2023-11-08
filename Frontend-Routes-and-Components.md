@@ -7,15 +7,15 @@
 + `/home`
   + `NewStatusComponent`
   + `NewsFeed`
-    + `PostsIndexComponent`
+    + `PostsIndexItem`
 
 + `/users/:userId`
   + `ProfilePage` (when currentUser.id == userId)
     + `NewStatusComponent`
-    + `PostsIndexComponent`
+    + `PostsIndexItem`
   + `UserWall`  (when currentUser.id != userId)
     + `NewPostComponent`
-    + `PostsIndexComponent`
+    + `PostsIndexItem`
 
 
 
