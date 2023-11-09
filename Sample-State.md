@@ -121,7 +121,15 @@
 	}
   },
   session: {
-	currentUser: 1
+        user: {
+		id: 1, 
+		firstName: Jason,
+		lastName: Jun,
+		email: 'jasonjun@gmail.com',
+		birthday: '01/01/1990',
+		sex: 'Male',
+		friends: [2,3]
+	}
   },
   ui: {
 	modalOpen: true
