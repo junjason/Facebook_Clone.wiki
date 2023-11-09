@@ -13,6 +13,10 @@
 * `POST /api/session` - signs in user
 * `DELETE /api/session` - signs out user
 
+### [Friends](https://github.com/junjason/Facebook_Clone/wiki/Backend-Routes#Friends)
+* `POST /api/friends` - creates new friend connection
+* `DELETE /api/friends/:id` - deletes friend connection with id of :id
+
 ### [Posts](https://github.com/junjason/Facebook_Clone/wiki/Backend-Routes#Posts)
 * `POST /api/posts` - creates new post
 * `GET /api/posts` - gets all posts related to user (based on query or data)
