@@ -9,7 +9,7 @@
 | `email`           | string    | not null, indexed, unique |
 | `phone_number`    | string    | not null, indexed, unique |
 | `birthday`        | string    | not null                  |
-| `sex`             | string    | not null                  |
+| `gender`          | string    | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
