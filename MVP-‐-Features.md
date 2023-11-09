@@ -1,5 +1,7 @@
 ## Feature List
 
+Metabook, a clone of Facebook, is a social networking application that connects users, allows users to make posts, view other people's walls/personal pages, and a lot more such as messaging and uploading images.
+
 9 Days in total, not including weekends.
 
 ### 1. (11/10: 0.5 days -> 0.5/9 days)(Setup) Hosting 
