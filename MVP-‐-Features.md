@@ -11,7 +11,7 @@ Metabook, a clone of Facebook, is a social networking application that connects 
 * Session data
 * Must be logged-in to access site, otherwise, hits splash page
 
-### 3. (11/13-11/14: 1.5 days -> 3/9 days) Main Feature 1: Profile Page - CRUD (add infinite scroll as well)
+### 3. (11/13-11/14: 1.5 days -> 3/9 days) Main Feature 1: Profile Page (add infinite scroll as well)
 * Has profile picture, cover picture and posts
 * Can change profile picture, cover picture, and create posts, update posts and delete posts
 
@@ -20,7 +20,7 @@ Metabook, a clone of Facebook, is a social networking application that connects 
 * Able to comment on any friend's post, as well as their own
 * Able to comment on comments
 
-### 5. (11/17: 1 day -> 5.5/9 days) Main Feature 3: Friending - CRUD
+### 5. (11/17: 1 day -> 5.5/9 days) Main Feature 3: Friending
 * Able to add friends
 * Able to un-friend
 
