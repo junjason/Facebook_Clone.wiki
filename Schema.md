@@ -65,7 +65,7 @@
 | `created_at`        | datetime             | not null                       |
 | `updated_at`        | datetime             | not null                       |
 * `commenter_id` is foreign key to table `users`
-* `parent_comment_id` is foreign key to table `comments` (comments on comments)
+* `parent_comment_id` is foreign key to table `comments` (commenting on comments)
 * `post_id` is foreign key to table `posts`
 * `belongs_to :commenter`
 * `belongs_to :parent_comment (unless is parent comment)`
