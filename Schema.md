@@ -1,6 +1,6 @@
 # Database Schema (Postgres SQL)
 
-## [Users](https://github.com/junjason/Facebook_Clone/wiki/Schema#Users)
+## [`Users`](https://github.com/junjason/Facebook_Clone/wiki/Schema#Users)
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | bigint    | not null, primary key     |
