@@ -1,6 +1,6 @@
 ## Feature List
 
-Metabook, a clone of Facebook, is a social networking application that connects users, allows users to make posts, view other people's walls/personal pages, and a lot more such as messaging and uploading images.
+Facemash, a clone of Facebook, is a social networking application that connects users, allows users to make posts, view other people's walls/personal pages, and a lot more such as messaging and uploading images.
 
 9 Days in total, not including weekends.
 
