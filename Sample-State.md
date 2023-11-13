@@ -8,7 +8,7 @@
 		  lastName: Jun,
 		  email: 'jasonjun@gmail.com',
 		  birthday: '01/01/1990',
-		  sex: 'Male',
+		  gender: 'Male',
 		  friends: [2,3]
 		}, 
 		2: {
@@ -17,7 +17,7 @@
 		  lastName: Lee,
 		  email: 'jasonlee@gmail.com',
 		  birthday: '12/01/1997',
-		  sex: 'Male',
+		  gender: 'Male',
 		  friends: [1]
 		},
 		3: {
@@ -26,7 +26,7 @@
 		  lastName: Kim,
 		  email: 'ekim00@gmail.com',
 		  birthday: '07/12/1990',
-		  sex: 'Female',
+		  gender: 'Female',
 		  friends: [1]
 		}, 
 	},
