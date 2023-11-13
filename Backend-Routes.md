@@ -5,7 +5,7 @@
 # API Endpoints
 
 ### [Users](https://github.com/junjason/Facebook_Clone/wiki/Backend-Routes#Users)
-* `GET /api/users` - gets user information
+* `GET /api/users/:id` - gets user information for user with id of :id 
 * `POST /api/users` - signs up user
 
 ### [Session](https://github.com/junjason/Facebook_Clone/wiki/Backend-Routes#Session)
